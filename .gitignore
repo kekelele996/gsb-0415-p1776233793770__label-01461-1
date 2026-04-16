@@ -1,0 +1,70 @@
+# ============================================================
+# 根目录 .gitignore — 适用于所有子项目
+# ============================================================
+
+# --- 构建产物 (C/C++ / Make) ---
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.exe
+backend.exe
+backend/backend
+game
+game.exe
+*.out
+*.app
+
+# --- 依赖 / 包管理 ---
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# --- IDE / 编辑器 ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-*
+
+# --- 系统 / 临时 ---
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+.cache/
+
+# --- 调试 / 测试 ---
+*.dSYM/
+coverage/
+.coverage
+htmlcov/
+*.gcda
+*.gcno
+*.gcov
+
+# --- 环境 / 密钥 (通用) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
